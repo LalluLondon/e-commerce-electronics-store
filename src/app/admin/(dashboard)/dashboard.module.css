@@ -1,0 +1,218 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.statCard {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.statIcon.blue { background: #eff6ff; color: #3b82f6; }
+.statIcon.green { background: #f0fdf4; color: #22c55e; }
+.statIcon.purple { background: #faf5ff; color: #a855f7; }
+.statIcon.orange { background: #fff7ed; color: #f97316; }
+
+.statInfo h3 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1d1d1f;
+  margin-bottom: 4px;
+}
+
+.statInfo p {
+  font-size: 13px;
+  color: #86868b;
+  font-weight: 500;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 24px;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1d1d1f;
+  margin-bottom: 20px;
+}
+
+/* ---- Chart ---- */
+.chartArea {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  height: 180px;
+  padding-top: 12px;
+}
+
+.chartBar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.bar {
+  width: 100%;
+  max-width: 40px;
+  background: linear-gradient(180deg, #3b82f6, #60a5fa);
+  border-radius: 6px 6px 0 0;
+  min-height: 8px;
+  transition: height 0.3s ease;
+}
+
+.chartLabel {
+  font-size: 11px;
+  color: #86868b;
+  font-weight: 500;
+}
+
+/* ---- Alert Cards ---- */
+.alertCards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.alertCard {
+  padding: 16px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.alertCard.danger {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.alertCard.warning {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.alertCount {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.alertCard.danger .alertCount { color: #dc2626; }
+.alertCard.warning .alertCount { color: #d97706; }
+
+.alertText {
+  font-size: 13px;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+/* ---- Table ---- */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: #86868b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table td {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #1d1d1f;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.statusBadge.pending { background: #fef3c7; color: #92400e; }
+.statusBadge.confirmed { background: #dbeafe; color: #1e40af; }
+.statusBadge.processing { background: #e0e7ff; color: #3730a3; }
+.statusBadge.shipped { background: #f3e8ff; color: #6b21a8; }
+.statusBadge.delivered { background: #dcfce7; color: #166534; }
+.statusBadge.cancelled { background: #fee2e2; color: #991b1b; }
+.statusBadge.refunded { background: #fce7f3; color: #9d174d; }
+
+/* ---- Top Products ---- */
+.topProduct {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.topProduct:last-child {
+  border-bottom: none;
+}
+
+.topProductInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.topProductName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.topProductSold {
+  font-size: 12px;
+  color: #86868b;
+}
+
+.topProductRevenue {
+  font-size: 14px;
+  font-weight: 700;
+  color: #22c55e;
+}
+
+@media (max-width: 900px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}

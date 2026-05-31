@@ -1,0 +1,62 @@
+.newsletter {
+  background: var(--accent);
+  color: white;
+  padding: 64px 24px;
+  text-align: center;
+  margin-top: 48px;
+}
+
+.content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.description {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 32px;
+}
+
+.form {
+  display: flex;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.input {
+  flex: 1;
+  padding: 16px 24px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+.button {
+  padding: 16px 32px;
+  border-radius: 30px;
+  background-color: var(--text-primary);
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all var(--transition-fast);
+}
+
+.button:hover {
+  background-color: #000;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .form {
+    flex-direction: column;
+  }
+}

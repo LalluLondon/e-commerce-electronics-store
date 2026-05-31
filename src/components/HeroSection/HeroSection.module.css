@@ -1,0 +1,174 @@
+.heroContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 24px;
+  background: var(--surface);
+  margin-bottom: 48px;
+  min-height: 500px;
+  position: relative;
+  overflow: hidden;
+}
+
+.slidesWrapper {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 0 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.textContent {
+  max-width: 600px;
+  position: relative;
+  z-index: 2;
+  animation: fadeUp 1s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1.05;
+  color: #ffffff;
+  margin-bottom: 24px;
+  letter-spacing: -2px;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+}
+
+.description {
+  font-size: 20px;
+  color: #a1a1aa;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 480px;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 40px;
+  background-color: #fff;
+  color: #000;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: all var(--transition-normal);
+}
+
+.ctaButton:hover {
+  background-color: var(--accent);
+  color: #fff;
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(41, 151, 255, 0.4);
+}
+
+.imageContent {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.imageGlow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(41, 151, 255, 0.4) 0%, rgba(0,0,0,0) 70%);
+  filter: blur(40px);
+  z-index: 0;
+}
+
+.mockImage {
+  width: 100%;
+  max-width: 550px;
+  height: 400px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 1;
+  transition: transform var(--transition-normal);
+  overflow: hidden;
+}
+
+.mockImage:hover {
+  transform: scale(1.03) translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.controls {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--border);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.dot.active {
+  background-color: var(--accent);
+  width: 24px;
+  border-radius: 12px;
+}
+
+@media (max-width: 900px) {
+  .slide {
+    flex-direction: column;
+    text-align: center;
+  }
+  .textContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .title {
+    font-size: 36px;
+  }
+}
